@@ -9,14 +9,14 @@ body:
     id: version
     attributes:
       label: Versione
-      placeholder: 0.5.2-alpha.1
+      placeholder: 0.5.3-alpha.1
     validations:
       required: true
   - type: input
     id: browser
     attributes:
       label: Browser, versione e sistema operativo
-      placeholder: Chrome 142, macOS / Windows
+      placeholder: Chrome su macOS / Safari su iPhone (indica il modello)
     validations:
       required: true
   - type: textarea

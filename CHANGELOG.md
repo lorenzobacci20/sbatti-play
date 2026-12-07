@@ -1,3 +1,19 @@
+# 0.5.3-alpha.1
+
+- GIS-013E rifinisce i fronti edilizi, i passaggi tra strada e lotto e i cortili più visibili nei sette settori di San Mariano.
+- Nuove geometrie per la rampa e i muri in Via De Bravis, i portoni di Via Benincasa e il camminamento e le aiuole in Via Aldo Moro.
+- Raccordi tra piazzali e bordi stradali rifiniti in S4 e S7. Restano alcuni tratti scoperti.
+- Conservati la missione di Nico, i salvataggi locali e il cavalcavia di Via Verdi con ferrovia e treno scenografico.
+
+Problemi noti:
+
+- Il collaudo su telefoni e Safari è ancora aperto. La build è verificata con Chrome desktop su Mac.
+- La manovra automatica nel cortile c-2_4 fallisce. In alcune soste la risalita in auto è intermittente.
+- Alcuni marciapiedi, giunzioni e raccordi altimetrici sono ancora incompleti. Il parcheggio sopraelevato a nord-est non è raggiungibile.
+- Facciate, lotti e arredi sono in parte stimati. Il cavalcavia è ricostruito e le pendenze dipendono dal modello CNR a 5 m.
+- F9 raccoglie segnalazioni soltanto nel collaudo locale. Sul sito usa i moduli GitHub o copia la scheda da inviare in privato.
+- Il salvataggio appartiene al profilo del browser. Cancellare i dati del sito elimina il salvataggio.
+
 # 0.5.2-alpha.1
 
 - Mondo GIS-011 G sull’intero km²: il suolo segue le classi osservate sull’ortofoto AGEA 2023 (prato curato e aperto, sottobosco, stoppie, terra lavorata, terra battuta, macchia, pavimentato), con texture nuove dipinte dal generatore. Le quote del terreno non cambiano rispetto alla 0.5.1.

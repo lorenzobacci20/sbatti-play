@@ -1,12 +1,12 @@
-# SBATTI — Alpha 0.5.3
+# SBATTI — Alpha 0.5.4
 
 [Gioca nel browser desktop](https://lorenzobacci20.github.io/sbatti-play/)
 
-Versione tecnica `0.5.3-alpha.1` · sorgente `192fe194dbda855a4d2b17b5b783dbd0be6efe1e` · Unity 6000.3.10f1 · scena `World_AOI-001`.
+Versione tecnica `0.5.4-alpha.1` · sorgente `017425c21e952e1293e5c832ab7dca79f562e8c8` · Unity 6000.3.10f1 · scena `World_AOI-001`.
 
-Alpha sperimentale con il mondo GIS-013E e una missione a San Mariano. Facciate, cortili, accessi e giardini sono stati rifiniti. Il collaudo del primo km² prosegue con i beta tester.
+Alpha sperimentale con il mondo GIS-013K e una missione a San Mariano. Piazzali, accessi e giunzioni sono stati completati, anche a nord-est del cavalcavia. Il collaudo del primo km² prosegue con i beta tester.
 
-Questo repository contiene esclusivamente la distribuzione compilata, il launcher e il database derivato da OpenStreetMap offerto con licenza ODbL ([database e attribuzione](releases/0.5.3-alpha.1/data/aoi-001/README.md)). Il sorgente del gioco resta privato.
+Questo repository contiene esclusivamente la distribuzione compilata, il launcher e il database derivato da OpenStreetMap offerto con licenza ODbL ([database e attribuzione](releases/0.5.4-alpha.1/data/aoi-001/README.md)). Il sorgente del gioco resta privato.
 
 Scegli Continua o Nuova partita. Su telefono usa lo stick a sinistra per muoverti o sterzare e trascina a destra per la visuale. Interagisci per parlare, entrare o uscire dall’auto. In auto usa Gas e Freno. Apri Pausa per riprendere o tornare al menu.
 

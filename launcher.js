@@ -59,7 +59,7 @@ byId("play").addEventListener("click", async () => {
 byId("retry").addEventListener("click", () => location.reload());
 byId("fullscreen").addEventListener("click", () => unity?.SetFullscreen(1));
 byId("copy-feedback").addEventListener("click", async () => {
-  let text = "SBATTI 0.5.3-alpha.1\nBrowser e sistema operativo: \nTipo: bug / idea\nCosa ho fatto (passaggi): \nCosa mi aspettavo: \nCosa è successo: \nSi ripete? sempre / a volte / una volta\nImpatto: blocco / grave / minore\nScreenshot facoltativo, senza dati privati.\n";
+  let text = "SBATTI 0.5.4-alpha.1\nBrowser e sistema operativo: \nTipo: bug / idea\nCosa ho fatto (passaggi): \nCosa mi aspettavo: \nCosa è successo: \nSi ripete? sempre / a volte / una volta\nImpatto: blocco / grave / minore\nScreenshot facoltativo, senza dati privati.\n";
   if (byId("copy-feedback").hasAttribute("data-beta-feedback")) {
     text += "Via o punto di riferimento pubblico: \nDispositivo (indica il modello se usi uno smartphone): \n"
       + "Tema: riconoscibilità / strade, edifici o infrastrutture mancanti / quartieri spogli / "

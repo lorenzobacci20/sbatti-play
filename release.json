@@ -1,51 +1,66 @@
 {
-  "version": "0.5.3-alpha.1",
-  "dateUtc": "2026-12-07T12:41:35.012938+00:00",
-  "sourceCommit": "192fe194dbda855a4d2b17b5b783dbd0be6efe1e",
+  "version": "0.5.4-alpha.1",
+  "dateUtc": "2026-12-16T11:48:41.947464+00:00",
+  "sourceCommit": "017425c21e952e1293e5c832ab7dca79f562e8c8",
   "scene": "World_AOI-001",
   "unityEditor": "6000.3.10f1",
-  "loader": "releases/0.5.3-alpha.1/Build/SBATTI.loader.js",
+  "loader": "releases/0.5.4-alpha.1/Build/SBATTI.loader.js",
   "transport": "uncompressed; optional HTTP compression managed by hosting",
   "unity": {
-    "dataUrl": "releases/0.5.3-alpha.1/Build/SBATTI.data",
-    "frameworkUrl": "releases/0.5.3-alpha.1/Build/SBATTI.framework.js",
-    "codeUrl": "releases/0.5.3-alpha.1/Build/SBATTI.wasm",
+    "dataUrl": "releases/0.5.4-alpha.1/Build/SBATTI.data",
+    "frameworkUrl": "releases/0.5.4-alpha.1/Build/SBATTI.framework.js",
+    "codeUrl": "releases/0.5.4-alpha.1/Build/SBATTI.wasm",
     "companyName": "DefaultCompany",
     "productName": "SBATTI",
     "productVersion": "0.1.0"
   },
   "knownIssues": [
     "Il collaudo su telefoni e Safari \u00e8 ancora aperto. La build \u00e8 verificata con Chrome desktop su Mac.",
-    "La manovra automatica nel cortile c-2_4 fallisce. In alcune soste la risalita in auto \u00e8 intermittente.",
-    "Alcuni marciapiedi, giunzioni e raccordi altimetrici sono ancora incompleti. Il parcheggio sopraelevato a nord-est non \u00e8 raggiungibile.",
-    "Facciate, lotti e arredi sono in parte stimati. Il cavalcavia \u00e8 ricostruito e le pendenze dipendono dal modello CNR a 5 m.",
+    "Nel cortile di Via Bernini (c-2_4) l'uscita in auto richiede due tempi e la manovra pu\u00f2 toccare i muri.",
+    "Camminando contro un'auto in sosta, Gabri pu\u00f2 spostarla di qualche centimetro.",
+    "Alcuni bordi tra pavimentazione e prato mostrano ancora linee sottili, piccoli gradini o un contorno a dente. A nord-est restano alcuni gradini vicino al cavalcavia e ai lati della rampa del parcheggio sopraelevato.",
+    "Il piano terra coperto del parcheggio sopraelevato non \u00e8 ricostruito. Facciate, lotti, piazzali e arredi sono in parte stimati. Il cavalcavia \u00e8 ricostruito e le pendenze dipendono dal modello CNR a 5 m.",
     "F9 raccoglie segnalazioni soltanto nel collaudo locale. Sul sito usa i moduli GitHub o copia la scheda da inviare in privato.",
     "Il salvataggio appartiene al profilo del browser. Cancellare i dati del sito elimina il salvataggio."
   ],
   "note": "Public prerelease version is recorded here; the unmodified Unity player retains source bundleVersion 0.1.0.",
   "world": {
-    "id": "GIS-013E",
-    "generator": "python3 -m sbatti_gis gis013e",
+    "id": "GIS-013K",
+    "generator": "python3 -m sbatti_gis gis013k",
     "packageSha256": {
-      "detail.json": "5affbecbb1d29e1026cfc7caa87e03727702bf80fb3f919b938eed832bb309d7",
-      "detail_meta.json": "32f2d8db95860f85a33e7aedc485f180b479fb06fdc332d1da32db9aef50c154",
+      "detail.json": "c9cfdc095e6e9cb8505b821731abd3b427dd5623219aae187ec1496c89b1bea8",
+      "detail_meta.json": "bc2dc288c15c8f22aaf5e01bdcfd59fe024a30524e5d90e0c66bdda3c34eb6d3",
       "infrastructure.json": "5cc40ffff896996dee255e08c553fe3971eb3a26c6c211edc3de660d187cff30",
-      "world.json": "06f2bf55aea01f74e6831c80d4cd5969b51bd845afa0cecf8814fe8c984cc11d",
-      "world_meta.json": "f85823adbb2d82b7105d5bf601710e6c2a62d87a17fb7f969c8d2f99a62ceb45"
+      "world.json": "b29a5ffea6a1c12bb4db86360feb0909874beb72a776e1b035a2be037238c85f",
+      "world_meta.json": "cd1e25e53f4e41545f7037bb508b6683b010a231c09f17deff5c576f37209dc1"
     },
     "detailMeshes": {
       "renderMeshes": 132,
       "renderReadable": 0,
       "collisionMeshes": 26,
       "collisionReadable": 26,
-      "packing": "collision_vertices_in=1148748, collision_vertices_out=305768, index_bytes_out=10503558, render_vertex_bytes_out=50515112, render_vertices_in=3221838, render_vertices_out=2356621"
+      "packing": "collision_vertices_in=1869513, collision_vertices_out=490362, index_bytes_out=14134944, render_vertex_bytes_out=63954168, render_vertices_in=3941736, render_vertices_out=2916398"
     },
-    "profile": "gis013e",
+    "profile": "gis013k",
     "cadastreSource": {
       "id": "ade-cartografia-catastale",
       "publisher": "Agenzia delle Entrate",
       "licence": "CC BY 4.0",
       "raw_sha256": "31418408e61d0e750d4a6b2b152e385f792f2984f7c6d593267fc4508dc929a9"
+    },
+    "provenanceChain": {
+      "art_plan_sha256": "c58b51e7efb6c4891e5a66960dff41c1b33b51697261e4ea8d2d8a2e007eb34f",
+      "baseline_world_sha256": "25e4e7a1f759bb19c53bee97c4d66573f29155c8914f151ecb37bcab194ee564",
+      "circulation_manifest_sha256": "4c6f9534dc6ef58cfb76f17866d0e6ad0561a662bacb30079ed00f55c2c50e43",
+      "decisions_sha256": "670f4e3820e40b3c23aa707775ec5197592081b60b8131bd043c296b9d0b4f73",
+      "finish_plan_sha256": "d9baf8d10bc2902a38183ab4024c5d4f678b1f98c09b162af27ce48d034848d1",
+      "gis013c_world_sha256": "22ea42611e45ed332ae59704681f88f0026643dbe4503b7af0ab992a9a2b6924",
+      "gis013d_world_sha256": "b2effa2b5fd67a07212b4da0d0de03fb66399e1a5243afb86ab1f455b211533b",
+      "gis013e_world_sha256": "06f2bf55aea01f74e6831c80d4cd5969b51bd845afa0cecf8814fe8c984cc11d",
+      "gis013f_world_sha256": "d230b15533868684bc7021ec584c69b857d36d52a5cee10839b33e8501e51321",
+      "repair_plan_sha256": "7ce173393a1cb78fd673729a65b1734b78e039f6289e62640f1e48dad6cc5f9a",
+      "trial_world_sha256": "a3585c0c2a4faf2103d515d5d24655c8531bfaccaa3bde083b6dde30833300db",
+      "yards_plan_sha256": "8dce5f5a1d91ddf5ba0de94e251d0f96b14fb8113fa1dbfb0fe8652165d7f489"
     },
     "playerContent": {
       "worldMetaInPlayer": true,
@@ -186,6 +201,12 @@
       "sourceCommit": "af49555c23ae2f01a873db46426e8f3238c19b08",
       "scene": "World_AOI-001",
       "manifest": "releases/0.5.2-alpha.1/release.json"
+    },
+    {
+      "version": "0.5.3-alpha.1",
+      "sourceCommit": "192fe194dbda855a4d2b17b5b783dbd0be6efe1e",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.5.3-alpha.1/release.json"
     }
   ],
   "experimental": true,
@@ -193,31 +214,31 @@
     "license": "ODbL-1.0 (OpenStreetMap-derived database); CNR HR-DTM-5m v1.3 CC BY 4.0; AGEA Ortofoto 2023 CC BY 4.0 (roof, ground-cover and canopy observations); Agenzia delle Entrate Cartografia catastale CC BY 4.0",
     "files": [
       {
-        "file": "releases/0.5.3-alpha.1/data/aoi-001/osm-extract.json",
+        "file": "releases/0.5.4-alpha.1/data/aoi-001/osm-extract.json",
         "sha256": "5a8dd3076372f9175b74f40686d9a6e240b274bcb81ea3895cfb56fcdeecb750"
       },
       {
-        "file": "releases/0.5.3-alpha.1/data/aoi-001/osm-detail-extract.json",
+        "file": "releases/0.5.4-alpha.1/data/aoi-001/osm-detail-extract.json",
         "sha256": "64d05f3df62a3c46ccab95b8d44c94aef94b8a52533cd73ca4f54c2593c1e070"
       },
       {
-        "file": "releases/0.5.3-alpha.1/data/aoi-001/osm-context-extract.json",
+        "file": "releases/0.5.4-alpha.1/data/aoi-001/osm-context-extract.json",
         "sha256": "9c82048f8886488ca760ace09c4fd8d157663eb1bfb109c9de86543aca7e8dab"
       },
       {
-        "file": "releases/0.5.3-alpha.1/data/aoi-001/osm-infrastructure-extract.json",
+        "file": "releases/0.5.4-alpha.1/data/aoi-001/osm-infrastructure-extract.json",
         "sha256": "d83f6d39770b2711007fd979c0e9b9f6e496ad14f0cb78a3bca5e14721bcfd15"
       },
       {
-        "file": "releases/0.5.3-alpha.1/data/aoi-001/derived-world.json",
-        "sha256": "f85823adbb2d82b7105d5bf601710e6c2a62d87a17fb7f969c8d2f99a62ceb45"
+        "file": "releases/0.5.4-alpha.1/data/aoi-001/derived-world.json",
+        "sha256": "cd1e25e53f4e41545f7037bb508b6683b010a231c09f17deff5c576f37209dc1"
       },
       {
-        "file": "releases/0.5.3-alpha.1/data/aoi-001/derived-detail.json",
-        "sha256": "32f2d8db95860f85a33e7aedc485f180b479fb06fdc332d1da32db9aef50c154"
+        "file": "releases/0.5.4-alpha.1/data/aoi-001/derived-detail.json",
+        "sha256": "bc2dc288c15c8f22aaf5e01bdcfd59fe024a30524e5d90e0c66bdda3c34eb6d3"
       },
       {
-        "file": "releases/0.5.3-alpha.1/data/aoi-001/derived-infrastructure.json",
+        "file": "releases/0.5.4-alpha.1/data/aoi-001/derived-infrastructure.json",
         "sha256": "5cc40ffff896996dee255e08c553fe3971eb3a26c6c211edc3de660d187cff30"
       }
     ],

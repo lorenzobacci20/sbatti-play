@@ -1,3 +1,21 @@
+# 0.5.4-alpha.1
+
+- GIS-013K completa la zona a nord-est del cavalcavia: piazzale davanti al parcheggio sopraelevato, piazzale di carico del capannone grigio, cortile del fabbricato lungo su Via Verdi, testata della strada di servizio e parcheggio accanto alla rampa.
+- Chiusi i buchi del terreno al piede del parcheggio sopraelevato, da cui si vedeva il cielo.
+- Rispetto alla 0.5.3: piazzali continui, raccordi fra strada e pavimentazione, accesso al parcheggio sopraelevato e il complesso industriale vicino alla ferrovia sono stati rifiniti.
+- L'auto lasciata in sosta resta ferma anche in pendenza e il rientro riesce al primo tentativo.
+- Conservati la missione di Nico, i salvataggi locali e il cavalcavia di Via Verdi con ferrovia e treno scenografico.
+
+Problemi noti:
+
+- Il collaudo su telefoni e Safari è ancora aperto. La build è verificata con Chrome desktop su Mac.
+- Nel cortile di Via Bernini (c-2_4) l'uscita in auto richiede due tempi e la manovra può toccare i muri.
+- Camminando contro un'auto in sosta, Gabri può spostarla di qualche centimetro.
+- Alcuni bordi tra pavimentazione e prato mostrano ancora linee sottili, piccoli gradini o un contorno a dente. A nord-est restano alcuni gradini vicino al cavalcavia e ai lati della rampa del parcheggio sopraelevato.
+- Il piano terra coperto del parcheggio sopraelevato non è ricostruito. Facciate, lotti, piazzali e arredi sono in parte stimati. Il cavalcavia è ricostruito e le pendenze dipendono dal modello CNR a 5 m.
+- F9 raccoglie segnalazioni soltanto nel collaudo locale. Sul sito usa i moduli GitHub o copia la scheda da inviare in privato.
+- Il salvataggio appartiene al profilo del browser. Cancellare i dati del sito elimina il salvataggio.
+
 # 0.5.3-alpha.1
 
 - GIS-013E rifinisce i fronti edilizi, i passaggi tra strada e lotto e i cortili più visibili nei sette settori di San Mariano.

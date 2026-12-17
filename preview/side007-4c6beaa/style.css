@@ -1,0 +1,121 @@
+:root{color-scheme:dark;--bg:#131b21;--panel:#1e2a30;--ink:#f1ebd8;--muted:#aebabc;--accent:#d9f279;--line:#415057;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 90% 5%,#30494355,transparent 48%)}main{max-width:1420px;margin:auto;padding:0 5vw}header{display:flex;justify-content:space-between;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}a{color:inherit;text-underline-offset:4px}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.brand{font-size:30px;font-weight:900;letter-spacing:-2px;text-decoration:none}.brand span{display:block;font:9px monospace;letter-spacing:2px;margin-top:6px}.badge,.eyebrow{font:12px monospace;letter-spacing:2px}.badge{border:1px solid var(--line);padding:12px}.intro{padding:52px 0 36px;position:relative}.eyebrow{color:var(--accent);margin-bottom:24px}h1{font-size:clamp(48px,7vw,92px);line-height:.97;letter-spacing:-5px;margin:0 0 26px;font-weight:900}h1 em{font-style:normal;color:var(--accent)}p,li,dd{font-size:15px;line-height:1.65;color:var(--muted)}.lead{font-size:19px;max-width:600px;color:var(--ink)}#player{position:relative;background:#0b1116;border:1px solid var(--line);min-height:470px;overflow:hidden}#cover{display:grid;grid-template-columns:1fr 1fr;min-height:470px}.road{position:relative;overflow:hidden;background:repeating-linear-gradient(0deg,transparent,transparent 47px,#75835919 48px),repeating-linear-gradient(90deg,#57716422,#57716422 47px,#75835919 48px);transform:skew(-8deg);margin:0 35px}.road:before{content:"";position:absolute;inset:-60px 20%;border:20px solid #90927f;border-radius:48%;box-shadow:0 0 0 5px #222c31,0 0 0 12px #aeb49c44;transform:rotate(22deg)}.road span{position:absolute;left:22%;top:27%;font:bold 90px monospace;color:var(--accent)}.start{padding:60px 35px;align-self:center}h2{font-size:27px;letter-spacing:-.8px;margin:0 0 18px}h3{font-size:17px;margin-top:30px}#play,#retry{background:var(--accent);border:0;padding:18px 28px;color:var(--bg);font-weight:800;font-size:18px;margin-top:12px}#play span{margin-left:55px}#unity-canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#172027}#unity-canvas:fullscreen{width:100vw;height:100vh;object-fit:contain}#unity-loading-bar,#load-error{text-align:center;padding:100px 30px}progress{width:min(430px,90%);height:10px;accent-color:var(--accent)}#status{color:var(--ink)}#load-error a{display:block;margin-top:25px}.player-bar{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-top:0;padding:14px 20px;font:12px monospace;color:var(--muted)}#fullscreen{background:none;border:0;color:var(--ink);font:12px monospace}#fullscreen:disabled{opacity:.4;cursor:default}.details{display:grid;grid-template-columns:1fr 1fr 1fr;gap:42px;padding:55px 0 45px}.details article+article{border-left:1px solid var(--line);padding-left:32px}.details .eyebrow{font-size:10px}dl{display:grid;grid-template-columns:110px 1fr;gap:12px 8px}dt{font:12px monospace;color:var(--accent);padding-top:4px}dd{margin:0;font-size:13px}.details ul{padding-left:18px}.action,.secondary{display:block;font-size:14px;margin:20px 0;color:var(--accent)}.text-button{border:0;padding:0;background:none;color:var(--accent);text-decoration:underline;font-size:inherit}.details p{font-size:14px}textarea{width:100%;min-height:180px;background:var(--panel);color:var(--ink)}footer{border-top:1px solid var(--line);padding:25px 0 40px;font:11px monospace;color:var(--muted)}footer p{font-size:11px}[hidden]{display:none!important}@media(min-width:1100px){.intro>p:not(.eyebrow){position:absolute;left:58%;top:112px;max-width:390px}.intro>p:last-child{top:220px;font-size:12px}}@media(max-width:850px){.details{grid-template-columns:1fr;gap:25px}.details article+article{border-left:0;border-top:1px solid var(--line);padding:28px 0 0}h1{letter-spacing:-2px}#cover{grid-template-columns:1fr}.road{display:none}#player{min-height:390px}.start{padding:40px 25px}.player-bar{gap:12px;font-size:10px}}
+
+.map-credit{margin:.4rem 0 0;font-size:.78rem;opacity:.8}
+.map-credit a{color:inherit}
+
+/* The Unity bridge adds this class only when a touch layout is available. */
+#player.touch-ready { min-height: 0; }
+.touch-ready #unity-canvas {
+  height: min(64vh, 34rem);
+  height: min(64svh, 34rem);
+  aspect-ratio: auto;
+  touch-action: none;
+}
+@media (orientation: portrait) and (max-width: 300px) {
+  .touch-ready #unity-canvas {
+    /* Leave room above the controls for several wrapped lines. */
+    height: 80vh;
+    height: 80svh;
+  }
+}
+@media (orientation: landscape) {
+  .touch-ready #unity-canvas {
+    height: min(83vh, 40rem);
+    height: min(83svh, 40rem);
+  }
+}
+/* Keep long dialogue below the actors when it has to sit above Avanti. */
+@media (orientation: portrait) and (max-width: 375px) {
+  #player.touch-ready:has(#touch-controls:not([hidden]) .touch-look[hidden]) {
+    padding-bottom: clamp(64px, calc(252px - 50vw), 112px);
+  }
+  #player.touch-ready:has(#touch-controls:not([hidden]) .touch-look[hidden]) #unity-canvas {
+    max-height: calc(100vh - 126px);
+    max-height: calc(100svh - 126px);
+  }
+}
+@media (orientation: landscape) and (max-width: 700px) {
+  #player.touch-ready:has(#touch-controls:not([hidden]) .touch-look[hidden]) {
+    padding-bottom: 20px;
+  }
+}
+#touch-controls {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  --touch-left: env(safe-area-inset-left, 0px);
+  --touch-right: env(safe-area-inset-right, 0px);
+  --touch-top: env(safe-area-inset-top, 0px);
+  --touch-bottom: env(safe-area-inset-bottom, 0px);
+}
+#touch-controls button, .touch-look, .touch-stick {
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.touch-look { position: absolute; inset: 0 0 0 42%; }
+.touch-stick {
+  position: absolute;
+  left: calc(12px + var(--touch-left));
+  bottom: calc(20px + var(--touch-bottom));
+  display: grid;
+  place-items: center;
+  width: clamp(78px, 23vw, 112px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 2px solid #bceadaaa;
+  background: #101f2bc4;
+}
+.touch-stick span {
+  width: 45%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #bceada;
+  pointer-events: none;
+}
+#touch-controls button {
+  min-height: 44px;
+  padding: 0 10px;
+  border: 1px solid #bceadaaa;
+  border-radius: 8px;
+  background: #132631eb;
+  color: #fff;
+  font: 700 14px Arial, sans-serif;
+}
+#touch-controls button.held { background: #34776c; }
+.touch-pause { position: absolute; top: calc(12px + var(--touch-top)); right: calc(12px + var(--touch-right)); }
+.touch-actions, .touch-pedals { position: absolute; right: calc(12px + var(--touch-right)); display: flex; gap: 8px; }
+.touch-actions { bottom: calc(76px + var(--touch-bottom)); }
+.touch-pedals { bottom: calc(20px + var(--touch-bottom)); }
+.touch-pedals button { min-width: 58px; }
+#touch-controls:has(.touch-look[hidden]) .touch-actions { bottom: calc(12px + var(--touch-bottom)); }
+
+.touch-caption-area {
+  position: absolute;
+  inset: calc(12px + var(--touch-top)) calc(12px + var(--touch-right))
+    calc(12px + var(--touch-bottom)) calc(12px + var(--touch-left));
+}
+.touch-caption {
+  position: absolute;
+  display: grid;
+  gap: 4px;
+  padding: 8px 11px;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  border-left: 3px solid #91f0c9;
+  border-radius: 6px;
+  background: rgb(9 18 24 / 85%);
+  color: #fff;
+  font: 16px/1.28 Arial, sans-serif;
+}
+.touch-caption strong { color: #a8f5d6; }
+.touch-caption-notice, .touch-caption-status { color: #e0e9e8; font-size: 14px; }
+.touch-caption-meta {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 10px;
+  color: #cfdddf;
+  font: 12px/1.25 Arial, sans-serif;
+}

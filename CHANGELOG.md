@@ -1,3 +1,8 @@
+# Archivio del sito · 2026-12-17
+
+- Per restare sotto il limite di 1 GB di GitHub Pages, il sito non serve più le build di 0.1.0-alpha.1, 0.2.0-alpha.1 e 0.2.0-alpha.2. Restano integre nei tag Git omonimi del repository; i loro `release.json` e i dati restano agli stessi indirizzi.
+- `preview/side007-4c6beaa/` ospita un'anteprima di collaudo dell'attività «Il treno sotto il ponte». Non è la versione dei beta tester, che resta la 0.5.4-alpha.1.
+
 # 0.5.4-alpha.1
 
 - GIS-013K completa la zona a nord-est del cavalcavia: piazzale davanti al parcheggio sopraelevato, piazzale di carico del capannone grigio, cortile del fabbricato lungo su Via Verdi, testata della strada di servizio e parcheggio accanto alla rampa.

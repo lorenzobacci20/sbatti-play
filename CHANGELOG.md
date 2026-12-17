@@ -1,3 +1,9 @@
+# Anteprima SIDE_007 · 2026-12-17, aggiornamento
+
+- `preview/side007-e8e7739/`: nuova anteprima di collaudo. **R** durante la partita riporta al checkpoint senza perdere la missione.
+- `preview/side007-4c6beaa/` rimanda alla nuova anteprima; i suoi payload non sono più serviti.
+- La versione dei beta tester resta la 0.5.4-alpha.1.
+
 # Archivio del sito · 2026-12-17
 
 - Per restare sotto il limite di 1 GB di GitHub Pages, il sito non serve più le build di 0.1.0-alpha.1, 0.2.0-alpha.1 e 0.2.0-alpha.2. Restano integre nei tag Git omonimi del repository; i loro `release.json` e i dati restano agli stessi indirizzi.

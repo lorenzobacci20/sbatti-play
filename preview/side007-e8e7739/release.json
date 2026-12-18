@@ -1,53 +1,16 @@
 {
   "preview": "side007-e8e7739",
+  "supersededBy": "0.5.5-alpha.1",
   "label": "Anteprima SIDE_007 \u2014 in collaudo",
-  "version": "0.5.4-alpha.1+side007-e8e7739",
-  "baseRelease": "0.5.4-alpha.1",
-  "defaultForBetaTesters": false,
-  "dateUtc": "2026-12-17T12:14:57.827109+00:00",
   "sourceCommit": "e8e77393308811f014980b0ad71a5c9a9afdc835",
-  "sourcePullRequest": "https://github.com/lorenzobacci20/SBATTI/pull/72",
-  "scene": "World_AOI-001",
-  "unityEditor": "6000.3.10f1",
-  "loader": "Build/SBATTI.loader.js",
-  "transport": "uncompressed; optional HTTP compression managed by hosting",
-  "unity": {
-    "dataUrl": "Build/SBATTI.data",
-    "frameworkUrl": "Build/SBATTI.framework.js",
-    "codeUrl": "Build/SBATTI.wasm",
-    "companyName": "DefaultCompany",
-    "productName": "SBATTI",
-    "productVersion": "0.1.0"
-  },
-  "candidatePlayerListingSha256": "378e45f107a6831ad69ba3d05f4f6ce8372f2cc1be94d8ce2513d17095fe40da",
   "payloadSha256": {
-    "SBATTI.loader.js": "62380482a5bb4755fab469b9a8b8f22009eeeacf824474e32758cf0c1878fc62",
-    "SBATTI.framework.js": "fe0769705be2393860b541dce62695c9a2c36a92307b52efac20e2ab19eec81f",
     "SBATTI.data": "34e3d3b1d1f905caf97afa21529bfcbd7d9d25bbaad7f1de65908e41a934935e",
+    "SBATTI.framework.js": "fe0769705be2393860b541dce62695c9a2c36a92307b52efac20e2ab19eec81f",
+    "SBATTI.loader.js": "62380482a5bb4755fab469b9a8b8f22009eeeacf824474e32758cf0c1878fc62",
     "SBATTI.wasm": "a2415759fcce3451662e265c5df6da69959cb6d41c00361326d06d2992b72001"
   },
-  "world": {
-    "id": "GIS-013K",
-    "packageSha256": {
-      "world.json": "b29a5ffea6a1c12bb4db86360feb0909874beb72a776e1b035a2be037238c85f",
-      "world_meta.json": "cd1e25e53f4e41545f7037bb508b6683b010a231c09f17deff5c576f37209dc1",
-      "detail.json": "c9cfdc095e6e9cb8505b821731abd3b427dd5623219aae187ec1496c89b1bea8",
-      "detail_meta.json": "bc2dc288c15c8f22aaf5e01bdcfd59fe024a30524e5d90e0c66bdda3c34eb6d3",
-      "infrastructure.json": "5cc40ffff896996dee255e08c553fe3971eb3a26c6c211edc3de660d187cff30"
-    },
-    "data": "../../releases/0.5.4-alpha.1/data/aoi-001/README.md"
-  },
-  "saves": "localStorage of the origin lorenzobacci20.github.io, shared with the main site and every other path of the origin: same keys sbatti.save.MAIN_001, sbatti.save.SIDE_007, sbatti.settings.",
-  "knownIssues": [
-    "Anteprima SIDE_007: \u00abAspetta il prossimo treno\u00bb c\u2019\u00e8 solo da tastiera (T) e controller (X); sui telefoni il treno passa da solo, fino a circa 4 minuti.",
-    "Anteprima SIDE_007: R riporta al checkpoint ma non corregge l\u2019incastro dell\u2019auto segnalato nel collaudo; il recupero diretto c\u2019\u00e8 solo da tastiera (su telefono e controller resta Pausa \u2192 Recupera).",
-    "Anteprima SIDE_007: salvataggi e impostazioni sono in comune con il sito principale; testi provvisori.",
-    "Il collaudo su telefoni e Safari \u00e8 ancora aperto. La build \u00e8 verificata con Chrome desktop su Mac.",
-    "Nel cortile di Via Bernini (c-2_4) l'uscita in auto richiede due tempi e la manovra pu\u00f2 toccare i muri.",
-    "Camminando contro un'auto in sosta, Gabri pu\u00f2 spostarla di qualche centimetro.",
-    "Alcuni bordi tra pavimentazione e prato mostrano ancora linee sottili, piccoli gradini o un contorno a dente. A nord-est restano alcuni gradini vicino al cavalcavia e ai lati della rampa del parcheggio sopraelevato.",
-    "Il piano terra coperto del parcheggio sopraelevato non \u00e8 ricostruito. Facciate, lotti, piazzali e arredi sono in parte stimati. Il cavalcavia \u00e8 ricostruito e le pendenze dipendono dal modello CNR a 5 m.",
-    "F9 raccoglie segnalazioni soltanto nel collaudo locale. Sul sito usa i moduli GitHub o copia la scheda da inviare in privato.",
-    "Il salvataggio appartiene al profilo del browser. Cancellare i dati del sito elimina il salvataggio."
-  ]
+  "payloads": "git tag preview/side007-e8e7739",
+  "history": "https://github.com/lorenzobacci20/sbatti-play/tree/preview/side007-e8e7739",
+  "retiredUtc": "2026-12-18T09:11:22.856176+00:00",
+  "redirectedUtc": "2026-12-18T09:11:22.856215+00:00"
 }

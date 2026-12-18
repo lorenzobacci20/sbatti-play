@@ -1,3 +1,24 @@
+# 0.5.5-alpha.1
+
+- Nuova attività «Il treno sotto il ponte» (SIDE_007): dopo «Solo un passaggio» Nico chiede una foto del treno dal cavalcavia di Via Verdi. T (X sul controller) fa passare il prossimo treno.
+- R durante la partita riporta al checkpoint, senza perdere i progressi della missione.
+- GIS-013L completa la rotatoria di Via Verdi e Via Corcianese a nord-est: arco nord, isola e rami a nord, prima tagliati dal confine del mondo e chiusi da un muro invisibile. Da Via Corcianese si raggiunge Via Verdi girando nel senso di marcia.
+- Il sito serve solo questa versione: le Alpha precedenti non sono più giocabili qui, i loro file restano nei tag Git della distribuzione. Le anteprime SIDE_007 rimandano a questa pagina.
+- Conservati la missione di Nico, i salvataggi locali della 0.5.4 e il cavalcavia di Via Verdi con ferrovia e treno scenografico.
+
+Problemi noti:
+
+- «Il treno sotto il ponte»: «Aspetta il prossimo treno» c’è solo da tastiera (T) e controller (X); sui telefoni il treno passa da solo, fino a circa 4 minuti. Testi provvisori.
+- R riporta al checkpoint ma non corregge l’incastro dell’auto segnalato nel collaudo; il recupero diretto c’è solo da tastiera (su telefono e controller resta Pausa → Recupera).
+- I rami a nord della rotatoria di Via Verdi e Via Corcianese finiscono dopo 15–24 m contro il confine del mondo; le quote dell’arco nord sono stimate e oltre la rotatoria il prato è uniforme.
+- Il collaudo su telefoni e Safari è ancora aperto. La build è verificata con Chrome desktop su Mac.
+- Nel cortile di Via Bernini (c-2_4) l'uscita in auto richiede due tempi e la manovra può toccare i muri.
+- Camminando contro un'auto in sosta, Gabri può spostarla di qualche centimetro.
+- Alcuni bordi tra pavimentazione e prato mostrano ancora linee sottili, piccoli gradini o un contorno a dente. A nord-est restano alcuni gradini vicino al cavalcavia e ai lati della rampa del parcheggio sopraelevato.
+- Il piano terra coperto del parcheggio sopraelevato non è ricostruito. Facciate, lotti, piazzali e arredi sono in parte stimati. Il cavalcavia è ricostruito e le pendenze dipendono dal modello CNR a 5 m.
+- F9 raccoglie segnalazioni soltanto nel collaudo locale. Sul sito usa i moduli GitHub o copia la scheda da inviare in privato.
+- Il salvataggio appartiene al profilo del browser. Cancellare i dati del sito elimina il salvataggio.
+
 # Anteprima SIDE_007 · 2026-12-17, aggiornamento
 
 - `preview/side007-e8e7739/`: nuova anteprima di collaudo. **R** durante la partita riporta al checkpoint senza perdere la missione.

@@ -1,6 +1,6 @@
 {
   "preview": "side007-4c6beaa",
-  "supersededBy": "0.5.5-alpha.1",
+  "supersededBy": "0.7.2-alpha.1",
   "label": "Anteprima SIDE_007 \u2014 in collaudo",
   "sourceCommit": "4c6beaa47b3e0539f5b405275702ff232a07804e",
   "payloads": "git tag preview/side007-4c6beaa",
@@ -12,5 +12,5 @@
     "SBATTI.wasm": "b76b26ea91415ddc35d95ba464bdb3cd07c86efcb16d935bc1801110d6c05cea"
   },
   "retiredUtc": "2026-12-17T12:15:11.080354+00:00",
-  "redirectedUtc": "2026-12-18T09:11:22.318254+00:00"
+  "redirectedUtc": "2026-12-24T14:12:55.927525+00:00"
 }

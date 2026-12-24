@@ -1,0 +1,437 @@
+{
+  "version": "0.7.2-alpha.1",
+  "dateUtc": "2026-12-24T14:12:55.485154+00:00",
+  "sourceCommit": "3baf04038899732f9f118194680acbc8d4a2a285",
+  "scene": "World_AOI-001",
+  "unityEditor": "6000.3.10f1",
+  "loader": "releases/0.7.2-alpha.1/Build/SBATTI.loader.js",
+  "transport": "Brotli/gzip decoded by the Unity loader (decompression fallback); no HTTP header required",
+  "runtimePayloads": [
+    {
+      "file": "SBATTI.loader.js",
+      "encoding": null,
+      "bytes": 117893,
+      "sha256": "6c3f36d162c28977fcc75d2cf9ea3589e89546df87a82b3be29e3936009843ed",
+      "decodedBytes": 117893,
+      "decodedSha256": "6c3f36d162c28977fcc75d2cf9ea3589e89546df87a82b3be29e3936009843ed"
+    },
+    {
+      "file": "SBATTI.framework.js.unityweb",
+      "encoding": "br",
+      "bytes": 78341,
+      "sha256": "4118ab74262b1401e83f3c9120ebf4ff8e0816c61f7f0df7807d3eddbd5ecedf",
+      "decodedBytes": 468454,
+      "decodedSha256": "1fc758c7debe68032af4606b9c52b7fd3da58985498c3fc5a25667388478bca0"
+    },
+    {
+      "file": "SBATTI.data.unityweb",
+      "encoding": "br",
+      "bytes": 5034117,
+      "sha256": "389a0685f2091909ebb0afa31448bbb2dea9c23d1106b0b641c48a14f88395fe",
+      "decodedBytes": 13794097,
+      "decodedSha256": "72b2a3ffdcc89ae32c8523e8fa70099b33ec8be100f7202b38d5ad614bbc609c"
+    },
+    {
+      "file": "SBATTI.wasm.unityweb",
+      "encoding": "br",
+      "bytes": 8561394,
+      "sha256": "ef538ec4909876ec72105343947f90c3a1898539c2090ab78c1dd4c465eb7947",
+      "decodedBytes": 49312438,
+      "decodedSha256": "5088d3627953dbda178edda231539802d674b0f80a2ccd684eb3fcf98a2db269"
+    }
+  ],
+  "unity": {
+    "dataUrl": "releases/0.7.2-alpha.1/Build/SBATTI.data.unityweb",
+    "frameworkUrl": "releases/0.7.2-alpha.1/Build/SBATTI.framework.js.unityweb",
+    "codeUrl": "releases/0.7.2-alpha.1/Build/SBATTI.wasm.unityweb",
+    "companyName": "DefaultCompany",
+    "productName": "SBATTI",
+    "productVersion": "0.1.0",
+    "streamingAssetsUrl": "releases/0.7.2-alpha.1/StreamingAssets"
+  },
+  "knownIssues": [
+    "Candidata AOI-002: perimetro operativo sperimentale, non accettato; AOI-001 resta non accettata e non dichiarata completa.",
+    "Nel territorio nuovo tipologie, facciate, altezze e arredi sono stimati dalle regole di San Mariano, senza schede o correzioni locali; i lotti non seguono la cartografia catastale.",
+    "Al raccordo fra Via Corcianese e il passo carraio a est (584, 330) restano un dislivello ereditato e un gradino di circa 10 cm.",
+    "Il territorio lontano arriva mentre giochi: richiede un server che serva anche la cartella StreamingAssets della versione. Con una connessione lenta gli edifici oltre il primo isolato compaiono dopo terreno e strade.",
+    "\u00abIl treno sotto il ponte\u00bb: \u00abAspetta il prossimo treno\u00bb c\u2019\u00e8 solo da tastiera (T) e controller (X); sui telefoni il treno passa da solo, fino a circa 4 minuti. Testi provvisori.",
+    "R riporta al checkpoint ma non corregge l\u2019incastro dell\u2019auto segnalato nel collaudo; il recupero diretto c\u2019\u00e8 solo da tastiera (su telefono e controller resta Pausa \u2192 Recupera).",
+    "Le quote dell'arco nord della rotatoria di Via Verdi e Via Corcianese sono stimate. Nel territorio nuovo restano gradini, accessi incompleti e alcuni marciapiedi stretti.",
+    "Il collaudo su telefoni e Safari \u00e8 ancora aperto. La build \u00e8 verificata con Chrome desktop su Mac.",
+    "Nel cortile di Via Bernini (c-2_4) l'uscita in auto richiede due tempi e la manovra pu\u00f2 toccare i muri.",
+    "Camminando contro un'auto in sosta, Gabri pu\u00f2 spostarla di qualche centimetro.",
+    "Alcuni bordi tra pavimentazione e prato mostrano ancora linee sottili, piccoli gradini o un contorno a dente. A nord-est restano alcuni gradini vicino al cavalcavia e ai lati della rampa del parcheggio sopraelevato.",
+    "Il piano terra coperto del parcheggio sopraelevato non \u00e8 ricostruito. Facciate, lotti, piazzali e arredi sono in parte stimati. Il cavalcavia \u00e8 ricostruito e le pendenze dipendono dal modello CNR a 5 m.",
+    "F9 raccoglie segnalazioni soltanto nel collaudo locale. Sul sito usa i moduli GitHub o copia la scheda da inviare in privato.",
+    "Il salvataggio appartiene al profilo del browser. Cancellare i dati del sito elimina il salvataggio."
+  ],
+  "note": "Public prerelease version is recorded here; the unmodified Unity player retains source bundleVersion 0.1.0.",
+  "world": {
+    "id": "GIS-013L",
+    "generator": "tools/gis/recipes/aoi-002-detail.sh (GIS-013L + extension AOI-002 + detail AOI-002)",
+    "packageSha256": {
+      "detail.json": "ab85338a0b630bb1c219b6e43a299efb5a0a96e84a3540820967bc8e941fb9d9",
+      "detail_meta.json": "a6fe7f48559248af6cc951f13cf5df1f2f96151abde0384491790a08e9ff58c5",
+      "infrastructure.json": "5cc40ffff896996dee255e08c553fe3971eb3a26c6c211edc3de660d187cff30",
+      "world.json": "7a665ddf78f8afd97e53d796741ae217a9ba7b6c673321f8877b0f9c1777dda9",
+      "world_meta.json": "ec828e3162e82554d4d1ab6c94182cce2b89ad90d8aebcb953d83e78e9373a11"
+    },
+    "detailMeshes": {
+      "renderMeshes": 219,
+      "renderReadable": 0,
+      "collisionMeshes": 51,
+      "collisionReadable": 51,
+      "packing": "collision_vertices_in=3048513, collision_vertices_out=808633, index_bytes_out=24745818, render_vertex_bytes_out=110667444, render_vertices_in=6787965, render_vertices_out=5080461"
+    },
+    "profile": "gis013l",
+    "cadastreSource": {
+      "id": "ade-cartografia-catastale",
+      "publisher": "Agenzia delle Entrate",
+      "licence": "CC BY 4.0",
+      "raw_sha256": "31418408e61d0e750d4a6b2b152e385f792f2984f7c6d593267fc4508dc929a9"
+    },
+    "provenanceChain": {
+      "annex_dtm_sha256": "beb6b40b42537b56c540ce78ad6f46f53bd023363ab4ddceb168ffea27d423c6",
+      "annex_plan_sha256": "b14100ce3415474e78d0c23b5600f020f793b1086e2a5ed753bf0f01c5324f66",
+      "art_plan_sha256": "c58b51e7efb6c4891e5a66960dff41c1b33b51697261e4ea8d2d8a2e007eb34f",
+      "baseline_world_sha256": "25e4e7a1f759bb19c53bee97c4d66573f29155c8914f151ecb37bcab194ee564",
+      "circulation_manifest_sha256": "4c6f9534dc6ef58cfb76f17866d0e6ad0561a662bacb30079ed00f55c2c50e43",
+      "decisions_sha256": "670f4e3820e40b3c23aa707775ec5197592081b60b8131bd043c296b9d0b4f73",
+      "finish_plan_sha256": "d9baf8d10bc2902a38183ab4024c5d4f678b1f98c09b162af27ce48d034848d1",
+      "gis013c_world_sha256": "22ea42611e45ed332ae59704681f88f0026643dbe4503b7af0ab992a9a2b6924",
+      "gis013d_world_sha256": "b2effa2b5fd67a07212b4da0d0de03fb66399e1a5243afb86ab1f455b211533b",
+      "gis013e_world_sha256": "06f2bf55aea01f74e6831c80d4cd5969b51bd845afa0cecf8814fe8c984cc11d",
+      "gis013f_world_sha256": "d230b15533868684bc7021ec584c69b857d36d52a5cee10839b33e8501e51321",
+      "gis013k_world_sha256": "b29a5ffea6a1c12bb4db86360feb0909874beb72a776e1b035a2be037238c85f",
+      "repair_plan_sha256": "7ce173393a1cb78fd673729a65b1734b78e039f6289e62640f1e48dad6cc5f9a",
+      "trial_world_sha256": "a3585c0c2a4faf2103d515d5d24655c8531bfaccaa3bde083b6dde30833300db",
+      "yards_plan_sha256": "8dce5f5a1d91ddf5ba0de94e251d0f96b14fb8113fa1dbfb0fe8652165d7f489"
+    },
+    "playerContent": {
+      "worldMetaInPlayer": true,
+      "gis010Meshes": {
+        "_DetailBridge": true,
+        "_DetailRailway": true,
+        "SceneryTrain_Car0": true,
+        "SceneryTrain_Car1": true,
+        "SceneryTrain_Car2": true
+      },
+      "gis011Content": {
+        "_DetailBackdrop": true,
+        "Retro_GMeadow": true,
+        "Retro_GWood": true,
+        "Retro_GStubble": true,
+        "Retro_GEarth": true,
+        "Retro_GYard": true,
+        "Retro_GScrub": true,
+        "Retro_GPaved": true
+      },
+      "materialNames": {
+        "Retro_AtlasG": true,
+        "Retro_Sidewalk": true,
+        "Retro_TrainBody": true,
+        "Retro_TrainBand": true
+      },
+      "requiredGIS011Markers": [
+        "Retro_GEarth",
+        "Retro_GMeadow",
+        "Retro_GPaved",
+        "Retro_GScrub",
+        "Retro_GStubble",
+        "Retro_GWood",
+        "Retro_GYard",
+        "_DetailBackdrop"
+      ],
+      "ok": true
+    }
+  },
+  "stream": {
+    "catalog": "releases/0.7.2-alpha.1/StreamingAssets/sbatti/stream_catalog.json",
+    "layoutHash": "fb4e988e1e8b34039a58219dab0297a0f9dbb5ac447466c3065b4d11542026d9",
+    "contentHash": "c2fb455350c37ac1fc889f6301843f732912f4d46827cb4ddd657f738f0efbcb",
+    "blocks": 50,
+    "packages": 150,
+    "bundles": 152,
+    "packageBytes": 73394375,
+    "sharedBytes": 831429,
+    "meshesInBundles": 375
+  },
+  "packages": [
+    {
+      "name": "com.unity.ai.navigation",
+      "version": "2.0.10"
+    },
+    {
+      "name": "com.unity.burst",
+      "version": "1.8.28"
+    },
+    {
+      "name": "com.unity.collections",
+      "version": "2.6.2"
+    },
+    {
+      "name": "com.unity.inputsystem",
+      "version": "1.18.0"
+    },
+    {
+      "name": "com.unity.mathematics",
+      "version": "1.3.3"
+    },
+    {
+      "name": "com.unity.render-pipelines.core",
+      "version": "17.3.0"
+    },
+    {
+      "name": "com.unity.render-pipelines.universal-config",
+      "version": "17.0.3"
+    },
+    {
+      "name": "com.unity.render-pipelines.universal",
+      "version": "17.3.0"
+    },
+    {
+      "name": "com.unity.shadergraph",
+      "version": "17.3.0"
+    },
+    {
+      "name": "com.unity.ugui",
+      "version": "2.0.0"
+    }
+  ],
+  "previousReleases": [
+    {
+      "version": "0.1.0-alpha.1",
+      "sourceCommit": "7e8d9f7fbc79832ef6646f1a5565e6feda923c6f",
+      "scene": "Prototype_Graybox",
+      "manifest": "releases/0.1.0-alpha.1/release.json",
+      "payloads": "git tag 0.1.0-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.1.0-alpha.1"
+    },
+    {
+      "version": "0.2.0-alpha.1",
+      "sourceCommit": "10a1850ae575ddd65c490502165a42ea8e78e125",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.2.0-alpha.1/release.json",
+      "payloads": "git tag 0.2.0-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.2.0-alpha.1"
+    },
+    {
+      "version": "0.2.0-alpha.2",
+      "sourceCommit": "69cf8a65d846381f9f919dcc92c3a50697c6ce12",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.2.0-alpha.2/release.json",
+      "payloads": "git tag 0.2.0-alpha.2",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.2.0-alpha.2"
+    },
+    {
+      "version": "0.3.0-alpha.1",
+      "sourceCommit": "fed500497b82b29740b174b312db8a8a29f540ef",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.3.0-alpha.1/release.json",
+      "payloads": "git tag 0.3.0-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.3.0-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "4c810ddcbb8662e583e29b0e1e44a385322064a4270120da7ece0845d390fd7b",
+        "SBATTI.framework.js": "68dbd93ffec408ae12bf4b5ed38ee019e4150107db4be34aa26179bfd1b7be1b",
+        "SBATTI.loader.js": "08ba4c9bd8972dc36fc5ea5358fae2300ac9f58b6ce2c59bcf509957c6f6c7ea",
+        "SBATTI.wasm": "f22cd2116f35e56be0876e8cd21fc18b357f059b4634c6ca9ea966233f05b1a5"
+      }
+    },
+    {
+      "version": "0.4.0-alpha.1",
+      "sourceCommit": "af75956fe0c1cdc39200ff5c923f696f005b9859",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.4.0-alpha.1/release.json",
+      "payloads": "git tag 0.4.0-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.4.0-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "4cab4321c322794749d7c8b3a0b13a1ad957a64734d7d6587472898661cd1d68",
+        "SBATTI.framework.js": "ebf23274ed9bf719e8b406974b791b1a93f3bdaf21aabdb0318977bb0d6d4038",
+        "SBATTI.loader.js": "d041ec41c5e79aaf14c1286a041f91edbd31911f62ec8556bb3e2597f42369ef",
+        "SBATTI.wasm": "772f63a583df63aaf03e0d60dbc7c2ddcccfdebe0a567c4455daf5f72c9ce487"
+      }
+    },
+    {
+      "version": "0.4.2-alpha.1",
+      "sourceCommit": "36eb65a0d850e5f1a76a5ec2d33a57a952f0fc45",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.4.2-alpha.1/release.json",
+      "payloads": "git tag 0.4.2-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.4.2-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "59d946833e33c945d1e028a333c4a510ffc9a882e6046974f77c787e3dbc57cf",
+        "SBATTI.framework.js": "e2d846b0d31a123a4b5b597987f9df335bc7875bdc17814f0f753fc65adee851",
+        "SBATTI.loader.js": "08064276162f6dedf7b8df7969fff420086a2ea0d70f29162c76040819585bb9",
+        "SBATTI.wasm": "c2fc3d53b1c1861e0a499470ae6aba00c6078a57521fa774e55fea1b3a6e7335"
+      }
+    },
+    {
+      "version": "0.4.3-alpha.1",
+      "sourceCommit": "e098ba0caf8fbd778a10d30728513032907a489e",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.4.3-alpha.1/release.json",
+      "payloads": "git tag 0.4.3-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.4.3-alpha.1",
+      "payloadSha256": {
+        "after.data": "ba30f1ee68b6f41074684d73190428cb29d3ad10ae284c7d69bd2964889e72ba",
+        "after.framework.js": "44557e2495f39f43fdf336e6e5ff99a53ff8b6de208ca4251e5a7819d917a9f7",
+        "after.loader.js": "b851fede318808cd4e2266f877cf243a0b520abed11675a9ace8ef8eeaa8b24c",
+        "after.wasm": "43abfc2437d8225162cd69bd878907833cdd3236984f20227c9af3437688e626"
+      }
+    },
+    {
+      "version": "0.5.0-alpha.1",
+      "sourceCommit": "8d28c03a4caf5ae252faa92bab353a7eefcaf067",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.5.0-alpha.1/release.json",
+      "payloads": "git tag 0.5.0-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.5.0-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "837d60f5e511e13a05257c8f6c61f62f23b336a942a7aae729923cfe6780201e",
+        "SBATTI.framework.js": "3e6b68f30893c44be89fae621a97c899032eb2dcfb42950c4d95ba415c52eecf",
+        "SBATTI.loader.js": "07296bee9d7b9752518c6d899f6f6397a2b8dcd7231e1f8d53c20db20f00b1d9",
+        "SBATTI.wasm": "d828dbd614be7c300aacca467b784a8818af37811e195523a664e8f2f155fb44"
+      }
+    },
+    {
+      "version": "0.5.1-alpha.1",
+      "sourceCommit": "c3739def738ca546d78bdf57f880df011042cb1c",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.5.1-alpha.1/release.json",
+      "payloads": "git tag 0.5.1-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.5.1-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "40c59fb31f26db9202c18bfcca0df3c27e3bb6b90e4b4d9b754f88a786e08a8d",
+        "SBATTI.framework.js": "2ad98fa7bd8090fe2097e837897001792ceb517d7d389354c64479b1a941ffb1",
+        "SBATTI.loader.js": "3c6302643211eea8545453654bc821f31b627ca81e3bb9d0b988a0d8fc767ec8",
+        "SBATTI.wasm": "0f794ddddb0b537b03a159dabda8aaa154bfc80467111654edc13fda0e76e556"
+      }
+    },
+    {
+      "version": "0.5.2-alpha.1",
+      "sourceCommit": "af49555c23ae2f01a873db46426e8f3238c19b08",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.5.2-alpha.1/release.json",
+      "payloads": "git tag 0.5.2-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.5.2-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "fd1f7f7cf9c8830b1da878cf474095845d6943ef97ee73250fd7cdc0fa66fb73",
+        "SBATTI.framework.js": "b4ed43e5ce89e96950ae233a42d0a98f496f4cc461b6b9a39a3d99a3342808aa",
+        "SBATTI.loader.js": "33914a550e082d22042de4ad66e4a42137e2ece5798068f96bf288c24452857b",
+        "SBATTI.wasm": "5a796ebe889e4e8f4d3bede49616fe547df9feb0da1fed7e4caa68f4baea77ba"
+      }
+    },
+    {
+      "version": "0.5.3-alpha.1",
+      "sourceCommit": "192fe194dbda855a4d2b17b5b783dbd0be6efe1e",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.5.3-alpha.1/release.json",
+      "payloads": "git tag 0.5.3-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.5.3-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "9691b5d858a43a61b521c5212c5b90e31c51a50e2fbc523ff107dd7fd56ad427",
+        "SBATTI.framework.js": "37ac6fba81631fca7b25a3dcd38451c4725c2193c667bd44ea52bb040b426f3e",
+        "SBATTI.loader.js": "85a8c612e4ee7f2be03ab4a4c9812f1258b2be7bbe7ebcb407502fbb9ab6596b",
+        "SBATTI.wasm": "99024c6af8b21ae118bf641616c306d53b2f511c8659fcaefd24637f22955234"
+      }
+    },
+    {
+      "version": "0.5.4-alpha.1",
+      "sourceCommit": "017425c21e952e1293e5c832ab7dca79f562e8c8",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.5.4-alpha.1/release.json",
+      "payloads": "git tag 0.5.4-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.5.4-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "350ff923c0dfcd795f247eb68fc9191944ae35c393f5da8f4e5128088e61a5a7",
+        "SBATTI.framework.js": "4bdecc742fdf540cd698335c12f1f0653055cbc7954cf435de370bd505c8c0bc",
+        "SBATTI.loader.js": "b22ca661b6db75353e752fe9bc04a4bcb460cba421b6b56f0946fa3da91907e5",
+        "SBATTI.wasm": "4a7bf40d0045e8fe3087e0ffbed569594c47d3cc12aad6576d1fe7b9729d5f39"
+      }
+    },
+    {
+      "version": "0.5.5-alpha.1",
+      "sourceCommit": "566f2918c7c13f388621297ddbd4277527ad5e63",
+      "scene": "World_AOI-001",
+      "manifest": "releases/0.5.5-alpha.1/release.json",
+      "payloads": "git tag 0.5.5-alpha.1",
+      "history": "https://github.com/lorenzobacci20/sbatti-play/tree/0.5.5-alpha.1",
+      "payloadSha256": {
+        "SBATTI.data": "f7417550b113c0918a81d09dc9bc44a99a3aeca826f67bca9d254931d410556e",
+        "SBATTI.framework.js": "fe0769705be2393860b541dce62695c9a2c36a92307b52efac20e2ab19eec81f",
+        "SBATTI.loader.js": "62380482a5bb4755fab469b9a8b8f22009eeeacf824474e32758cf0c1878fc62",
+        "SBATTI.wasm": "a2415759fcce3451662e265c5df6da69959cb6d41c00361326d06d2992b72001"
+      }
+    }
+  ],
+  "retiredPreviews": [
+    {
+      "preview": "side007-4c6beaa",
+      "redirectsTo": "0.7.2-alpha.1",
+      "payloads": "git tag preview/side007-4c6beaa"
+    },
+    {
+      "preview": "side007-e8e7739",
+      "redirectsTo": "0.7.2-alpha.1",
+      "payloads": "git tag preview/side007-e8e7739"
+    }
+  ],
+  "status": "Anteprima per i beta tester",
+  "ownerAcceptance": "PENDING",
+  "experimental": true,
+  "data": {
+    "license": "ODbL-1.0 (OpenStreetMap-derived database); CNR HR-DTM-5m v1.3 CC BY 4.0; AGEA Ortofoto 2023 CC BY 4.0 (roof, ground-cover and canopy observations); Agenzia delle Entrate Cartografia catastale CC BY 4.0",
+    "files": [
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-extract.json",
+        "sha256": "5a8dd3076372f9175b74f40686d9a6e240b274bcb81ea3895cfb56fcdeecb750"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-detail-extract.json",
+        "sha256": "64d05f3df62a3c46ccab95b8d44c94aef94b8a52533cd73ca4f54c2593c1e070"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-context-extract.json",
+        "sha256": "9c82048f8886488ca760ace09c4fd8d157663eb1bfb109c9de86543aca7e8dab"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-infrastructure-extract.json",
+        "sha256": "d83f6d39770b2711007fd979c0e9b9f6e496ad14f0cb78a3bca5e14721bcfd15"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/derived-world.json",
+        "sha256": "ec828e3162e82554d4d1ab6c94182cce2b89ad90d8aebcb953d83e78e9373a11"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/derived-detail.json",
+        "sha256": "a6fe7f48559248af6cc951f13cf5df1f2f96151abde0384491790a08e9ff58c5"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/derived-infrastructure.json",
+        "sha256": "5cc40ffff896996dee255e08c553fe3971eb3a26c6c211edc3de660d187cff30"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-extract-aoi-002.json",
+        "sha256": "e9fdeba02c61e0e8edfef3fc791c35b1fa5791062543fa735addd0459a8f8750"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-context-extract-aoi-002.json",
+        "sha256": "e0f2a52044d52be9d7a9920969fc7bae4a7e81054b77889cf21087cd4ba1471e"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-detail-extract-aoi-002.json",
+        "sha256": "20fe4e28730e9a48bccc115b79f73a736ad5742251d15a551de0a5b872737a96"
+      },
+      {
+        "file": "releases/0.7.2-alpha.1/data/aoi-001/osm-poi-extract-aoi-002.json",
+        "sha256": "36fcabc2c48c997db0f0e56af7288af87e27bfd8025c672b3ce2bdaeb9b5a598"
+      }
+    ],
+    "attribution": [
+      "\u00a9 OpenStreetMap contributors (ODbL)",
+      "CNR HR-DTM-5m v1.3, Panza M., Muto M., Rossi M., Alvioli M., Iovine G., Marchesini I. 2026, CC BY 4.0, doi:10.5281/zenodo.24009736",
+      "Contiene dati AGEA - Ortofoto 2023 (CC BY 4.0)",
+      "Contiene dati catastali dell\u2019Agenzia delle Entrate (CC BY 4.0)"
+    ]
+  }
+}

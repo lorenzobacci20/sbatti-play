@@ -1,3 +1,27 @@
+# 0.7.2-alpha.1
+
+- Primo scaricamento compresso con Brotli e decodificato dal loader di Unity: non serve alcuna intestazione speciale del server.
+- Nuova partita e Continua restituiscono il controllo quando sono pronti terreno, collisioni ed edifici vicini alla posizione ripristinata; l'avanzamento mostrato è quello reale.
+- Se un dettaglio non arriva, dopo un'attesa limitata si gioca comunque; durante il caricamento dal titolo si può annullare senza toccare il salvataggio.
+- Conservati mondo, missioni, checkpoint, salvataggi e comportamento di R.
+
+Problemi noti:
+
+- Candidata AOI-002: perimetro operativo sperimentale, non accettato; AOI-001 resta non accettata e non dichiarata completa.
+- Nel territorio nuovo tipologie, facciate, altezze e arredi sono stimati dalle regole di San Mariano, senza schede o correzioni locali; i lotti non seguono la cartografia catastale.
+- Al raccordo fra Via Corcianese e il passo carraio a est (584, 330) restano un dislivello ereditato e un gradino di circa 10 cm.
+- Il territorio lontano arriva mentre giochi: richiede un server che serva anche la cartella StreamingAssets della versione. Con una connessione lenta gli edifici oltre il primo isolato compaiono dopo terreno e strade.
+- «Il treno sotto il ponte»: «Aspetta il prossimo treno» c’è solo da tastiera (T) e controller (X); sui telefoni il treno passa da solo, fino a circa 4 minuti. Testi provvisori.
+- R riporta al checkpoint ma non corregge l’incastro dell’auto segnalato nel collaudo; il recupero diretto c’è solo da tastiera (su telefono e controller resta Pausa → Recupera).
+- Le quote dell'arco nord della rotatoria di Via Verdi e Via Corcianese sono stimate. Nel territorio nuovo restano gradini, accessi incompleti e alcuni marciapiedi stretti.
+- Il collaudo su telefoni e Safari è ancora aperto. La build è verificata con Chrome desktop su Mac.
+- Nel cortile di Via Bernini (c-2_4) l'uscita in auto richiede due tempi e la manovra può toccare i muri.
+- Camminando contro un'auto in sosta, Gabri può spostarla di qualche centimetro.
+- Alcuni bordi tra pavimentazione e prato mostrano ancora linee sottili, piccoli gradini o un contorno a dente. A nord-est restano alcuni gradini vicino al cavalcavia e ai lati della rampa del parcheggio sopraelevato.
+- Il piano terra coperto del parcheggio sopraelevato non è ricostruito. Facciate, lotti, piazzali e arredi sono in parte stimati. Il cavalcavia è ricostruito e le pendenze dipendono dal modello CNR a 5 m.
+- F9 raccoglie segnalazioni soltanto nel collaudo locale. Sul sito usa i moduli GitHub o copia la scheda da inviare in privato.
+- Il salvataggio appartiene al profilo del browser. Cancellare i dati del sito elimina il salvataggio.
+
 # 0.5.5-alpha.1
 
 - Nuova attività «Il treno sotto il ponte» (SIDE_007): dopo «Solo un passaggio» Nico chiede una foto del treno dal cavalcavia di Via Verdi. T (X sul controller) fa passare il prossimo treno.

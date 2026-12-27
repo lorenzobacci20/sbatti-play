@@ -1,16 +1,16 @@
 {
   "preview": "side007-e8e7739",
-  "supersededBy": "0.5.5-alpha.1",
+  "supersededBy": "0.7.2-alpha.1",
   "label": "Anteprima SIDE_007 \u2014 in collaudo",
   "sourceCommit": "e8e77393308811f014980b0ad71a5c9a9afdc835",
+  "payloads": "git tag preview/side007-e8e7739",
+  "history": "https://github.com/lorenzobacci20/sbatti-play/tree/preview/side007-e8e7739",
   "payloadSha256": {
     "SBATTI.data": "34e3d3b1d1f905caf97afa21529bfcbd7d9d25bbaad7f1de65908e41a934935e",
     "SBATTI.framework.js": "fe0769705be2393860b541dce62695c9a2c36a92307b52efac20e2ab19eec81f",
     "SBATTI.loader.js": "62380482a5bb4755fab469b9a8b8f22009eeeacf824474e32758cf0c1878fc62",
     "SBATTI.wasm": "a2415759fcce3451662e265c5df6da69959cb6d41c00361326d06d2992b72001"
   },
-  "payloads": "git tag preview/side007-e8e7739",
-  "history": "https://github.com/lorenzobacci20/sbatti-play/tree/preview/side007-e8e7739",
   "retiredUtc": "2026-12-18T09:11:22.856176+00:00",
-  "redirectedUtc": "2026-12-18T09:11:22.856215+00:00"
+  "redirectedUtc": "2026-12-24T14:12:55.928177+00:00"
 }
